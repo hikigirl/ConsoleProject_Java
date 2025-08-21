@@ -1,0 +1,15 @@
+com.test.project
+com.test.project.data
+com.test.project.file
+com.test.project.menu
+com.test.project.service.hotelmanage
+com.test.project.service.hotelsearch
+com.test.project.service.interfaces
+com.test.project.service.login
+com.test.project.service.reservationcheck
+com.test.project.service.reservationmanage
+com.test.project.service.review
+com.test.project.service.signin
+com.test.project.service.userhistory
+com.test.project.ui
+com.test.project.util
